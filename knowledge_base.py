@@ -56,7 +56,7 @@ rules = {
         "THEN": "Patient may have Hypertension"
     },
     "Tuberculosis": {
-        "IF": ["cough", "fever", "fatigue", "loss of appetite"],
+        "IF": ["persistent cough", "fever", "fatigue", "coughing up blood"],
         "THEN": "Patient may have Tuberculosis"
     }
 }
